@@ -1,0 +1,16 @@
+.cafechi-header-container,.cafechi-header-cafe-name,.cafechi-header-logo {
+    padding: 20px;
+    direction: ltr;
+}
+
+.cafechi-header-logo{
+    line-height: 120px;
+    margin: 0;
+    margin-left: 600px;
+    
+}
+
+.cafechi-header-cafe-name{
+   line-height: 100px;
+   margin-left: 650px;
+}   
